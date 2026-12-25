@@ -1,6 +1,6 @@
 # Zig tutorial for beginners: wordcount
 
-Companion repo for the Elite Dev News video "Zig Tutorial for Beginners".
+Companion repo for the Elite Dev News video ["Zig Tutorial for Beginners: Learn Zig 0.17 from Zero by Building a CLI"](https://youtu.be/mEMR9tB_-LQ).
 
 `wordcount` is a tiny `wc`: it counts the lines, words and bytes in a file, and it
 also tells you the most common word. It is about 130 lines of Zig in one file,
@@ -16,11 +16,16 @@ also tells you the most common word. It is about 130 lines of Zig in one file,
 
 ## Video
 
-Video: VIDEO_URL
+Video: https://youtu.be/mEMR9tB_-LQ
 
 | Chapter | Code |
 |---|---|
-| CHAPTER | FILE / LINES |
+| 0:00 What we build | `sample.txt`, the final run next to `wc` |
+| 1:14 Install Zig 0.17, zig init and zig build run | `build.zig`, `build.zig.zon` |
+| 3:46 Hello world in 0.17: writers, flush, const vs var | `src/main.zig` lines 77-93 (the stdout writer and `flush()`) |
+| 6:17 Error handling: try, catch and optionals | `src/main.zig` lines 53-75 (`catch \|err\|`), 35-51 and 86-91 (`?Top`) |
+| 8:40 Allocators and defer: find a memory leak | `src/main.zig` lines 35-51 and 74 (`defer`) |
+| 10:36 Tests, Debug vs ReleaseFast, cross-compiling | `src/main.zig` lines 98-126, `zig build test`, `zig build -Dtarget=...` |
 
 ## You need
 
