@@ -1,0 +1,3 @@
+Zig has no hidden control flow.
+Zig has no hidden memory allocations.
+Zig has no preprocessor and no macros.

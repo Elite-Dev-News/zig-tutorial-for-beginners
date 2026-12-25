@@ -1,0 +1,16 @@
+// The package manifest ("zon" = Zig Object Notation). Made by `zig init`.
+.{
+    .name = .wordcount,
+    .version = "0.1.0",
+    // A unique id for this package. Changing this has security and trust
+    // implications.
+    .fingerprint = 0xd0693794c089d472,
+    .minimum_zig_version = "0.17.1",
+    // No dependencies: everything comes from the standard library.
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
